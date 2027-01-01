@@ -129,14 +129,9 @@ public class WatchList {
 	 * created Media objects using the Constructor from 
 	 * the Media class
 	 */
-	
-	//I basically just made this method as well as
-	//the random Media constructor to do test cases with.
-	
-	//Commenting it out bc it'll error since you don't have access
-	//to my Media class
+
     
-	/*
+
 	public WatchList(int size, int capacity) {
    	 
     	this.capacity = capacity;
@@ -157,7 +152,7 @@ public class WatchList {
     	}
    	 
 	}
-	*/
+
 	
     
 	/*
@@ -977,7 +972,7 @@ public class WatchList {
             	
             	count++;
             	
-            	i--; //1000 lines!!! :((((((((((((((((((((((((((((((((((((((
+            	i--; 
             	
         	}
         	
@@ -1125,10 +1120,10 @@ public class WatchList {
     	WatchList w = new WatchList(4);
     	w.append(m1);
     	w.append(m2);
-    	String stupid = w.toString(false);
+    	String string1 = w.toString(false);
     	System.out.println(w.getSize());
     	System.out.println(w.getCapacity());
-    	System.out.println(stupid);
+    	System.out.println(string1);
     	WatchList r = new WatchList();
     	r.append(m2);
     	r.append(m1);
@@ -1171,40 +1166,40 @@ public class WatchList {
    	 
     	//test RemoveAllGenreAndType
     	System.out.println("------------");
-    	WatchList dumb = new WatchList(2);
-    	System.out.println(dumb.getSize() + " 0");
-    	System.out.println(dumb.getCapacity() + " 2");
+    	WatchList wl1 = new WatchList(2);
+    	System.out.println(wl1.getSize() + " 0");
+    	System.out.println(wl1.getCapacity() + " 2");
    	 
-    	System.out.println(dumb.append(m2));
-    	System.out.println(dumb.append(m1));
-    	System.out.println(dumb.getCapacity() + " 4");
-    	System.out.println(dumb.getSize() + " 2");
-    	dumb.addToFront(m3);
-    	System.out.println(dumb.toString(true));
+    	System.out.println(wl1.append(m2));
+    	System.out.println(wl1.append(m1));
+    	System.out.println(wl1.getCapacity() + " 4");
+    	System.out.println(wl1.getSize() + " 2");
+    	wl1.addToFront(m3);
+    	System.out.println(wl1.toString(true));
    	 
-    	System.out.println("2 " + dumb.removeAll(Media.Type.SERIES, Media.Genre.ACTION));
+    	System.out.println("2 " + wl1.removeAll(Media.Type.SERIES, Media.Genre.ACTION));
    	 
-    	System.out.println(dumb.getCapacity() + " 4");
-    	System.out.println(dumb.getSize() + " 1");
+    	System.out.println(wl1.getCapacity() + " 4");
+    	System.out.println(wl1.getSize() + " 1");
    	 
-    	Media[] moronic = new Media[4];
-    	moronic[0] = m3;
+    	Media[] med1 = new Media[4];
+    	med1[0] = m3;
     	System.out.println(Arrays.equals(q, w.getQueue()));
    	 
    	 
-    	//dumb random tests
+    	// tests
     	/*
     	System.out.println("hsdaljs");
    	 
     	int capacity = WatchList.randomIntInRangeInclusive(1, 20);
     	System.out.println(capacity);
    	 
-    	WatchList horrible = new WatchList(0, capacity);
-    	System.out.println(horrible.getCapacity() + " " + capacity);
-    	System.out.println(horrible.getSize() + " " + 0);
-    	Media[] terrible = new Media[capacity];
-    	System.out.println(horrible.toString(true));
-    	//assertTrue(Arrays.equals(terrible, horrible.getQueue()));
+    	WatchList wl2 = new WatchList(0, capacity);
+    	System.out.println(wl2.getCapacity() + " " + capacity);
+    	System.out.println(wl2.getSize() + " " + 0);
+    	Media[] med2 = new Media[capacity];
+    	System.out.println(wl2.toString(true));
+    	//assertTrue(Arrays.equals(med2, wl2.getQueue()));
    	 
    	 
     	//appender

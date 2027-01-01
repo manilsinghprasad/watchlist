@@ -17,7 +17,7 @@ public class Media {
 	private LocalDateTime releaseYear;
 	private int numSeasons; //-1 if not a series
 	private LocalDateTime dateExpiring;
-	private boolean watched;//a show that you've seen before can still be in your watchlist
+	private boolean watched;// a show that you've seen before can still be in your watchlist
 	
 //public Media constructor
 	public Media(String title, 
@@ -36,9 +36,9 @@ public class Media {
 	}
 	
 	
-	//Semi-Random Media Object A.K.A. overkill constructor
+	//Semi-Random Media Object A.K.A. overkill constructor that needs no args to create the media object
 	
-	/*
+	
 	public Media() {
 		
 		//title will just be lowercase letter a-z
@@ -358,7 +358,7 @@ public class Media {
 		
 	}
 
-*/
+
 	public String getTitle() {
 		return title;
 	}
